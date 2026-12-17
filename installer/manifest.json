@@ -1,200 +1,190 @@
 {
-  "build": "26797085",
   "files": {
     "ui-datacollections_assets_all.bundle": {
-      "base": "8aa059224502d02f729dda92e8afebdc53ae78613577898a89d16cd0f6dd91cf",
+      "base": "28e13a210fa04b84b4d90ab4bff968dea8225834608aa19a8dd6fda54ffdac17",
       "accepted": [
-        "9d1f27304ea6020f7b432bfdf5209e06eb97a6be820107108c266f2002a11cdd"
+        "af22b4609c4985e4015f335e585658b00d3501555ded88c6b312bafef8c9439b"
       ],
       "legacyGrokV2": []
     },
     "ui-tablefactories_assets_all.bundle": {
-      "base": "0b4a3e6832df2a78d16ae0773e72038ff59b15590f967e2a2f4480d0b520fa73",
+      "base": "633818c240cd3602f8e43efa7a8adf04d620530d800e2b3cafe9c96673c8f134",
       "accepted": [
-        "c450dcf5ad7a8d9cc423a89e9f2409a066e36659492c8bd7e22ed5c3d5fabb34"
+        "116e8bf34ee3908cf193aec68b562434d3ff4e8f12160877c98b259777f72442"
       ],
       "legacyGrokV2": []
     },
     "ui-tableviews_assets_all.bundle": {
-      "base": "398948cb49cf887623eed03db760fc35cd3ef44185cee4258498c6167df88aff",
+      "base": "290428a9dc143016a4c49d148641440c2845af351b52a337c0f8ad0e7f0bfbfe",
       "accepted": [
-        "0e622a34abb79cfc93754ce8827257c537a328835f3b091f7d83b1a3e4fbaaa8"
+        "6bb20529a701c4cf45c20213897e5c89598692f4f0ec74621334857b2582d4de"
       ],
       "legacyGrokV2": []
     },
     "ui-tileslayouts_assets_all.bundle": {
-      "base": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+      "base": "77a875e1029eb7d399d31f1eb36b2f4d5e54a3faf01cb38b1a7f27a4c0df4531",
       "accepted": [
-        "fd5128400084823a659335edf78c1c1751970d4dbbc150c1ba7773b0620aed3d"
+        "e622e7d719c062b623f2f812879c462141989bb2ce53fc473ebec6629a253602"
       ],
       "legacyGrokV2": []
     },
     "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle": {
-      "base": "aded80c3beedcd4be426bb673de0ad407aad0568a7ad92d64763b7fe3ee84aef",
+      "base": "187fda11a002093ce19a6562cc79379d94c2add9a5407e4e107e9243b4ade9a8",
       "accepted": [
-        "02735cda181de1ee8443e01626b8ca60095b4b74e5679b9b3a685a430588f8b0",
-        "e1394a9e8e31907b03d0dece0c821039d4214b139d13c7d302e59d535e84ad90",
-        "f6ba6253912a706e19435e742bfa567a618a139eb316a7404e87050602c17749",
-        "e23e2eff3e1a13edf9519e8a2a3b0b7223cc2415c3535fd12ec46cd12af2d48d"
+        "09f3f8d91761ab96278c0ea23d61ecdf5d7bbffd42badf3eebfa4f67bc70fed1",
+        "592f111441f9ebaee4c0e33e9d90c8d2dc4ff986759c68342c41b9709a528eda"
       ],
       "legacyGrokV2": []
     },
     "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle": {
-      "base": "c176eea98119332512cd3e5ab1ee07a11e0e3c5b2e55cb6caa1f8ef54b69ed20",
+      "base": "654171076b549f0df65eba272e5f2a4904662771c785644ed2a10229d1d742fa",
       "accepted": [
-        "ef61332b2320def3e2a568771a7deb4c1eab523f3595304fdeb9704e53869d9e",
-        "1a8295c61a605f4d729732cb8e178b8c2bda62cf259b622cd6db7e4ea6541424"
+        "83669403d87e02a3dbf5e0279ab2b20f7b855c5ca1972938cc7acf966bd356f4"
       ],
       "legacyGrokV2": []
     },
     "ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle": {
-      "base": "25fad901a77a442afb2c04a967cb0338590aa6a8ca37d90d0b3846fbb2a0667e",
+      "base": "f15c40af7f806eb8d6a186576b1534fc22a10b504b75a1b6925bc81562301fc3",
       "accepted": [
-        "404200d553173044dd6619a9046eb1ea3f5f62df339f1e8679c8152b6e98d478"
+        "1a2dbcb84ae7f2399e822958406c352487760d2d509e570fcd26c8a4d5c3e1d4"
       ],
       "legacyGrokV2": []
     }
   },
   "variants": {
     "fixed": {
-      "ui-datacollections_assets_all.bundle": "9d1f27304ea6020f7b432bfdf5209e06eb97a6be820107108c266f2002a11cdd",
-      "ui-tablefactories_assets_all.bundle": "c450dcf5ad7a8d9cc423a89e9f2409a066e36659492c8bd7e22ed5c3d5fabb34",
-      "ui-tableviews_assets_all.bundle": "0e622a34abb79cfc93754ce8827257c537a328835f3b091f7d83b1a3e4fbaaa8",
-      "ui-tileslayouts_assets_all.bundle": "fd5128400084823a659335edf78c1c1751970d4dbbc150c1ba7773b0620aed3d",
-      "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle": "7b46b65d5132510ba0c7d34b7122cccee5101654fe81ff759684b9d523128bb4",
-      "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle": "8c119af16f9c4d57fd9e5e5ae8c8204568d5d9fc72ca65b0941caf8c6d88350b",
-      "ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle": "404200d553173044dd6619a9046eb1ea3f5f62df339f1e8679c8152b6e98d478"
+      "ui-datacollections_assets_all.bundle": "af22b4609c4985e4015f335e585658b00d3501555ded88c6b312bafef8c9439b",
+      "ui-tablefactories_assets_all.bundle": "116e8bf34ee3908cf193aec68b562434d3ff4e8f12160877c98b259777f72442",
+      "ui-tableviews_assets_all.bundle": "6bb20529a701c4cf45c20213897e5c89598692f4f0ec74621334857b2582d4de",
+      "ui-tileslayouts_assets_all.bundle": "e622e7d719c062b623f2f812879c462141989bb2ce53fc473ebec6629a253602",
+      "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle": "7bfba306c2bb01bc14e8bc0310585c5c065473d98a57d3a4306f07ecee951560",
+      "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle": "83669403d87e02a3dbf5e0279ab2b20f7b855c5ca1972938cc7acf966bd356f4",
+      "ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle": "1a2dbcb84ae7f2399e822958406c352487760d2d509e570fcd26c8a4d5c3e1d4"
     },
     "overlay": {
-      "ui-datacollections_assets_all.bundle": "9d1f27304ea6020f7b432bfdf5209e06eb97a6be820107108c266f2002a11cdd",
-      "ui-tablefactories_assets_all.bundle": "c450dcf5ad7a8d9cc423a89e9f2409a066e36659492c8bd7e22ed5c3d5fabb34",
-      "ui-tableviews_assets_all.bundle": "0e622a34abb79cfc93754ce8827257c537a328835f3b091f7d83b1a3e4fbaaa8",
-      "ui-tileslayouts_assets_all.bundle": "fd5128400084823a659335edf78c1c1751970d4dbbc150c1ba7773b0620aed3d",
-      "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle": "0193a96e2d5f8ec49e55f29811b824ae2315aab640972fbed1ae78be80795275",
-      "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle": "8c119af16f9c4d57fd9e5e5ae8c8204568d5d9fc72ca65b0941caf8c6d88350b",
-      "ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle": "404200d553173044dd6619a9046eb1ea3f5f62df339f1e8679c8152b6e98d478"
+      "ui-datacollections_assets_all.bundle": "af22b4609c4985e4015f335e585658b00d3501555ded88c6b312bafef8c9439b",
+      "ui-tablefactories_assets_all.bundle": "116e8bf34ee3908cf193aec68b562434d3ff4e8f12160877c98b259777f72442",
+      "ui-tableviews_assets_all.bundle": "6bb20529a701c4cf45c20213897e5c89598692f4f0ec74621334857b2582d4de",
+      "ui-tileslayouts_assets_all.bundle": "e622e7d719c062b623f2f812879c462141989bb2ce53fc473ebec6629a253602",
+      "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle": "fc2dcbd9e8f9f1076d2371e62a4e2768c846e746993dbc04d2caf3705c31604e",
+      "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle": "83669403d87e02a3dbf5e0279ab2b20f7b855c5ca1972938cc7acf966bd356f4",
+      "ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle": "1a2dbcb84ae7f2399e822958406c352487760d2d509e570fcd26c8a4d5c3e1d4"
     }
   },
-  "styleHash": "44f92ef5b5bc0537e3821cbf963aab2fa25563e1b9695895337d26cc0fc914a7",
+  "build": "27314995",
+  "installerRevision": "R2.8",
+  "styleHash": "d42b04aa0c576133d4a8ec1f8cb6409d2b652c5b23f60204ef681991f922d9c4",
   "skinHashes": {
-    "skins/FM27_grok_fixed_1366x768/grok.uss": "633ea4ef55ff9e706aa76f8f73e07728166e38ffafec737d9f4fa777ef5a3e6c",
+    "skins/FM27_grok_fixed_1366x768/grok.uss": "c3b81869823765c7c8a528015a4ce755d5473e92719f35a8177b3fca8828910c",
     "skins/FM27_grok_fixed_1366x768/skin.json": "e37457144386f6f58f430faae71781e0bf28abdae9a48cc2dc9f93e929334f8d",
-    "skins/FM27_grok_fixed_1440x900/grok.uss": "1569edaac0010630531577015f21f2c9f5e52cd8c6545862dd79807e047ccabe",
+    "skins/FM27_grok_fixed_1440x900/grok.uss": "bbdc554a836c536e4951bb82833259a29a52ba44d658939b17cef20df0040b77",
     "skins/FM27_grok_fixed_1440x900/skin.json": "dece0529c108e812170f6f334058b7cde8dd51fcc1fad525e55e8f2d4fa41e44",
-    "skins/FM27_grok_fixed_1920x1080/grok.uss": "7dad06c7ab8aaa1ac67edae6ffcb29660156b388d5111edd1cce40a87de37651",
+    "skins/FM27_grok_fixed_1920x1080/grok.uss": "931e8d8669f796c556b4778e221404664a235fdd878c1193f1b7666d8842b464",
     "skins/FM27_grok_fixed_1920x1080/skin.json": "7c59ed98633cacf90154ad53fda50d8b87921555866d27e7a303e3e98f027692",
-    "skins/FM27_grok_fixed_2560x1440/grok.uss": "949c9f11449f4adf8bb75f3fcecb2066caf62f09518381507b3cd55637a71e08",
+    "skins/FM27_grok_fixed_2560x1440/grok.uss": "621db713e6befe2e7326f7b5ad16a6f9826f0953248ea22ef90ba099786a9c36",
     "skins/FM27_grok_fixed_2560x1440/skin.json": "22b88edbf57c1885d67a51730f8a314bbfb3b1dcfe34e07d6783da5aeabd81b1",
-    "skins/FM27_grok_fixed_3840x2160/grok.uss": "201db9e1e3e25df6e27391b529cd3f283503d360c0f52f64fff6a1f5ffec95c0",
+    "skins/FM27_grok_fixed_3840x2160/grok.uss": "6e442774a38faa6d22783c66944cd5f5037999520fa00e75a77e0ba445ee38cc",
     "skins/FM27_grok_fixed_3840x2160/skin.json": "42cf1c1a18c42009b41fd514ac013d75fa5fdc02e9eb501255efc5d3dc71169c",
-    "skins/FM27_grok_overlay_1280x1024/grok.uss": "c9d2bee0ca832d7bffd84f400dfcba7190a619e24d153b6812a0954e9ac93493",
+    "skins/FM27_grok_overlay_1280x1024/grok.uss": "11dfbbd5bd14bd368a731cb6966d8f427bb7688930a8a482e63a502b76e76c4f",
     "skins/FM27_grok_overlay_1280x1024/skin.json": "1dbd0e96beb803129f236b0d0b5f4954ffc4df526e043b72674776ce7fab6114",
-    "skins/FM27_grok_overlay_1366x768/grok.uss": "6fd69a62f7aa5f6acad1429b8789bc72cfa3ae0b2582bbe352f98faa94c52534",
+    "skins/FM27_grok_overlay_1366x768/grok.uss": "25eb32849183e88d6bfa6acf72f59e7a6921a00755075f3aa191e295979a22c4",
     "skins/FM27_grok_overlay_1366x768/skin.json": "2ce77187eb95a159069ad64a041047498da8b2c80b865440388c4beaa6e6d193",
-    "skins/FM27_grok_overlay_1440x900/grok.uss": "6d35b11012e738180c60694ee72f574d2ec84b041b2b2c568a668c00c35b835f",
+    "skins/FM27_grok_overlay_1440x900/grok.uss": "ab3550f2cb7420d409dc022726752b820301fd1f2ec98b9f26526d9a86387cca",
     "skins/FM27_grok_overlay_1440x900/skin.json": "c5861a1b40ee75be6a36fe103985ddfdd62107bdb6129259b71f4552616eb3d2",
-    "skins/FM27_grok_overlay_1920x1080/grok.uss": "786c5547a10848e4d99bc927dcc9290bb97b10755908807c4cb094ae8a09b45c",
+    "skins/FM27_grok_overlay_1920x1080/grok.uss": "0167276da976175138b256aec85fd6dff3b0097c4f5a1bc0c33c65cde6d7061b",
     "skins/FM27_grok_overlay_1920x1080/skin.json": "edcdacc77b12178ebe79d3c66abe247872aa4d74ee32c8e1ef0cc0921aaeab40",
-    "skins/FM27_grok_overlay_2560x1440/grok.uss": "7ed6a64e9ec9c1caa1ba559daac7fd00e9d3850de88dd4d67b58edff36196a84",
+    "skins/FM27_grok_overlay_2560x1440/grok.uss": "5d76c0fea03aa118497eae4437716f207fc1e95e6bfe508853c0ed4668c974ca",
     "skins/FM27_grok_overlay_2560x1440/skin.json": "b3c95fff8d4cd7d242f09d7049d7228522b16931922da8346ab11e39ce6f7b09",
-    "skins/FM27_grok_overlay_3840x2160/grok.uss": "76667852f0d74ce9981267db11e16358da6adb7bc3903a8479bf90ff17c94c77",
+    "skins/FM27_grok_overlay_3840x2160/grok.uss": "b5d05e4e1918a3a76ace6726ca690337975769e026e956567d8fb216305e21a6",
     "skins/FM27_grok_overlay_3840x2160/skin.json": "72fac745a21de83a5bcd7e1eaea2536821bcdbcbe15755a9c4ae010fab413257"
-  },
-  "installerRevision": "R2.6.2",
-  "catalog": {
-    "relativePath": "fm_Data/StreamingAssets/aa/catalog.bin",
-    "base": "bbd96d1b55378db1e6ec85f8e5ea4fd69931924304e4019e4bbeb7cf131edd8b",
-    "accepted": [
-      "4672a7467fdb75171f5a23afa8ae8a384ff206da526e011e5fa0a12ddf8dc27a",
-      "6440c6e0861173d0f672a30e8866e05c287d7d3c4bb3460318b6b620dd472dc2"
-    ],
-    "records": [
-      {
-        "name": "ui-datacollections_assets_all.bundle",
-        "originalCrc": 2980233661,
-        "originalSize": 145994,
-        "fixedCrc": 756995306,
-        "fixedSize": 146728,
-        "catalogOffset": 397996,
-        "overlayCrc": 756995306,
-        "overlaySize": 146728
-      },
-      {
-        "name": "ui-tablefactories_assets_all.bundle",
-        "originalCrc": 3638037946,
-        "originalSize": 186035,
-        "fixedCrc": 2490620009,
-        "fixedSize": 188085,
-        "catalogOffset": 410190,
-        "overlayCrc": 2490620009,
-        "overlaySize": 188085
-      },
-      {
-        "name": "ui-tableviews_assets_all.bundle",
-        "originalCrc": 2043102592,
-        "originalSize": 359788,
-        "fixedCrc": 129563893,
-        "fixedSize": 363812,
-        "catalogOffset": 410462,
-        "overlayCrc": 129563893,
-        "overlaySize": 363812
-      },
-      {
-        "name": "ui-tileslayouts_assets_all.bundle",
-        "originalCrc": 961124700,
-        "originalSize": 933527,
-        "fixedCrc": 3793157531,
-        "fixedSize": 941547,
-        "catalogOffset": 411896,
-        "overlayCrc": 3793157531,
-        "overlaySize": 941547
-      },
-      {
-        "name": "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
-        "originalCrc": 2853863696,
-        "originalSize": 9333980,
-        "fixedCrc": 1951404536,
-        "fixedSize": 9451946,
-        "catalogOffset": 412864,
-        "overlayCrc": 4184261786,
-        "overlaySize": 9450241
-      },
-      {
-        "name": "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle",
-        "originalCrc": 3701217634,
-        "originalSize": 3715979,
-        "fixedCrc": 1188912986,
-        "fixedSize": 3760174,
-        "catalogOffset": 413198,
-        "overlayCrc": 1188912986,
-        "overlaySize": 3760174
-      },
-      {
-        "name": "ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle",
-        "originalCrc": 1704242069,
-        "originalSize": 539034,
-        "fixedCrc": 1418010579,
-        "fixedSize": 555606,
-        "catalogOffset": 414192,
-        "overlayCrc": 1418010579,
-        "overlaySize": 555606
-      }
-    ],
-    "variants": {
-      "fixed": "a0c3ea07f8736a536aeb2cba5c9f107eababb9044e7b3617853ca391247378c3",
-      "overlay": "f6bd1a6f746a7ef8efaa580b6d1e1507e98b60e29c370b48bac76f293b3c7c2c"
-    }
   },
   "abilityModes": {
     "ca": "46b58b3f2fc778d6658e02fd0e7304c75f51bd20f1b4e6983156cc9ca62a5189",
     "capa": "608eccd2d3bd7ea6020e3c64e37efacf6b4efaa20e0fb84c85cd35f9d3f4cb1a",
     "off": "ceb057012176b0629ee4df5999a6e9dca6ac69de53e9802d0db02a2860887677"
   },
-  "hiddenDll": {
-    "relativePath": "fm_Data/Plugins/x86_64/game_plugin.dll",
-    "detection": "unique-shared-gate-v1",
-    "caGuard": "4181ff42414350",
-    "paGuard": "4181ff42415050",
-    "skipBytes": 9
+  "catalog": {
+    "relativePath": "fm_Data/StreamingAssets/aa/catalog.bin",
+    "base": "b4ab08fdc9ef7185547ab8a37c2c7304f4ae243d667991b2840aaeb66459a8d8",
+    "accepted": [
+      "3f25a5f477066ae4f4d026d950fd1f73cd954d29276125b25439e5ea6355d318",
+      "1ea22d767f6cc1f9f09cd56c99c9b4a9bc076fc5903cca7f4ac2944fd95f646e"
+    ],
+    "records": [
+      {
+        "name": "ui-datacollections_assets_all.bundle",
+        "originalCrc": 1139473874,
+        "originalSize": 146315,
+        "fixedCrc": 3190690212,
+        "fixedSize": 147168,
+        "catalogOffset": 398996,
+        "overlayCrc": 3190690212,
+        "overlaySize": 147168
+      },
+      {
+        "name": "ui-tablefactories_assets_all.bundle",
+        "originalCrc": 2043445945,
+        "originalSize": 190477,
+        "fixedCrc": 2407157879,
+        "fixedSize": 192541,
+        "catalogOffset": 411190,
+        "overlayCrc": 2407157879,
+        "overlaySize": 192541
+      },
+      {
+        "name": "ui-tableviews_assets_all.bundle",
+        "originalCrc": 271125470,
+        "originalSize": 369013,
+        "fixedCrc": 2908312145,
+        "fixedSize": 373360,
+        "catalogOffset": 411462,
+        "overlayCrc": 2908312145,
+        "overlaySize": 373360
+      },
+      {
+        "name": "ui-tileslayouts_assets_all.bundle",
+        "originalCrc": 1384005572,
+        "originalSize": 936758,
+        "fixedCrc": 2735113401,
+        "fixedSize": 944120,
+        "catalogOffset": 412896,
+        "overlayCrc": 2735113401,
+        "overlaySize": 944120
+      },
+      {
+        "name": "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
+        "originalCrc": 2640355801,
+        "originalSize": 9373362,
+        "fixedCrc": 1682481854,
+        "fixedSize": 9499527,
+        "catalogOffset": 413864,
+        "overlayCrc": 871179506,
+        "overlaySize": 9491263
+      },
+      {
+        "name": "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle",
+        "originalCrc": 2662365412,
+        "originalSize": 3763849,
+        "fixedCrc": 1525571447,
+        "fixedSize": 3813094,
+        "catalogOffset": 414198,
+        "overlayCrc": 1525571447,
+        "overlaySize": 3813094
+      },
+      {
+        "name": "ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle",
+        "originalCrc": 2515418107,
+        "originalSize": 543725,
+        "fixedCrc": 3478759010,
+        "fixedSize": 558865,
+        "catalogOffset": 415192,
+        "overlayCrc": 3478759010,
+        "overlaySize": 558865
+      }
+    ],
+    "variants": {
+      "fixed": "ca90d2e47555d6d487ce725eab0c17978933158d7a2f045388fed71f5ff71318",
+      "overlay": "b3ea38734be57ab3500a26ded49ea22bb9d3f16c4fe1b4390826780b9b819e2c"
+    }
   }
 }
